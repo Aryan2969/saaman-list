@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#16a34a">
+  <meta name="description" content="Ghar ki grocery list. Sab phones par live sync, offline bhi chalti hai.">
+  <title>Saaman List — Ghar ki grocery list</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand">
+        <img src="icon.svg" alt="" class="logo" width="44" height="44">
+        <div>
+          <h1>Saaman List</h1>
+          <p class="subtitle">Ghar ki grocery list</p>
+        </div>
+      </div>
+      <button id="shareBtn" class="btn btn-share" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4l4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Share karo
+      </button>
+    </header>
+
+    <main>
+      <form id="addForm" class="add-form" autocomplete="off">
+        <input id="nameInput" type="text" placeholder="Item likho... jaise doodh, atta" maxlength="60" aria-label="Item ka naam" enterkeyhint="done">
+        <input id="qtyInput" type="text" placeholder="Kitna? (1 kg, 2 packet)" maxlength="30" aria-label="Matra">
+        <button type="submit" class="btn btn-add">+ Add karo</button>
+      </form>
+
+      <section class="list-head">
+        <h2 id="listTitle">List</h2>
+        <button id="clearBtn" class="btn-link" type="button" hidden>Kharida hua hatao</button>
+      </section>
+
+      <ul id="list" class="list" aria-live="polite"></ul>
+
+      <div id="empty" class="empty">
+        <div class="empty-icon" aria-hidden="true">🛒</div>
+        <p class="empty-title">List khali hai</p>
+        <p class="muted">Upar item add karo. List sab phones par apne aap update hoti hai, internet ke bina bhi khulti hai.</p>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <p id="syncStatus" class="muted small" role="status">Sab phones par live sync · Offline bhi chalti hai</p>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

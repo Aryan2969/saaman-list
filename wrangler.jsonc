@@ -1,0 +1,16 @@
+{
+  "name": "saaman-list",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "saaman-list-local",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Saaman List — Ghar ki grocery list",
+  "short_name": "Saaman List",
+  "description": "Ghar ki grocery list. Offline chalti hai, share link se family tak pahunchti hai.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f4",
+  "theme_color": "#16a34a",
+  "lang": "hi",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

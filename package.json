@@ -1,0 +1,16 @@
+{
+  "name": "94daea64-5ef5-45ad-94e7-840a061b0947",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "wrangler": "^4.175.0"
+  }
+}
